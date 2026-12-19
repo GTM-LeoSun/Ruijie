@@ -141,6 +141,7 @@
                     </svg>
                 </a>
                 <a href="Indice-Battlecards.html"
+                <a id="btn-reyee-battlecards" href="Indice-Battlecards.html"
                    class="tool-card secondary-tool flex items-center justify-between p-5 rounded-2xl text-white active-scale transition-all duration-200">
                     <span class="font-semibold leading-snug">Catálogo y comparativas de Reyee</span>
                     <svg class="w-5 h-5 ml-3 flex-shrink-0 opacity-70" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
@@ -240,6 +241,15 @@
                     gtag('event', 'click_scenario_solutions', {
                         'event_category': 'Sales Tools',
                         'event_label': 'Scenario-based Solutions'
+                    });
+                });
+            }
+            var btnReyeeBattlecards = document.getElementById('btn-reyee-battlecards');
+            if (btnReyeeBattlecards) {
+                btnReyeeBattlecards.addEventListener('click', function() {
+                    gtag('event', 'click_reyee_battlecards', {
+                        'event_category': 'Sales Tools',
+                        'event_label': 'Catálogo y comparativas de Reyee'
                     });
                 });
             }
